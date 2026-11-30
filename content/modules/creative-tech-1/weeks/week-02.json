@@ -14,5 +14,8 @@
     "assets/images/情绪板（moodboard）.png"
   ],
   "introduction": "This lesson focuses on concepts: software and networks are designed to solve specific problems; while they assist you, they also \"prescribe\" how you work. Artists should not merely be consumers but should ask, \"What do we lose by using this tool?\" The lesson also explains and expands upon certain technical terms.",
-  "video": ""
+  "video": "",
+  "process_log_label": "Process log · Project 0 phase",
+  "process_log": "This week Boyd framed tools as things that \"prescribe\" how we work, and asked what we lose by using them. I applied the same question to my Project 0 object, the universal charger. Instead of relying on search engines or AI, I gathered nine sources: life-cycle studies, EU and UK policy papers, and WIRED and Mintel reports. The finding that shaped my design: over 70% of a charger's manufacturing impact comes from its electronic components, not its plastic shell. A device designed to reduce waste can itself become e-waste once the technology around it changes. I built a mood board around exploded views (Cornelia Parker, Todd McLellan, Damián Ortega), so that the visitor looks inside the object, not just at its surface. Next, I will separate the layers in Photoshop and turn them into a sprite sheet.",
+  "process_log_note": "These are my own experiences and notes. English is not my first language, so I used Claude (an AI tool) to edit the English and shorten the entry."
 }

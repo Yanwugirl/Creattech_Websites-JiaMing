@@ -125,6 +125,25 @@ async function renderBlog(moduleId) {
       card.appendChild(meta);
     }
 
+    // Assessed process-log entry (ARTD6232 Part C): shown first, above the full post.
+    if (week.process_log && week.process_log.trim()) {
+      const box = document.createElement("div");
+      box.className = "process-log";
+      const h3 = document.createElement("h3");
+      h3.textContent = week.process_log_label || "Process log";
+      const p = document.createElement("p");
+      p.textContent = week.process_log;
+      box.appendChild(h3);
+      box.appendChild(p);
+      if (week.process_log_note) {
+        const note = document.createElement("p");
+        note.className = "process-log-note";
+        note.textContent = week.process_log_note;
+        box.appendChild(note);
+      }
+      card.appendChild(box);
+    }
+
     ACM_SECTIONS.forEach((section) => {
       const text = week[section.name];
       if (!text || !text.trim()) return;

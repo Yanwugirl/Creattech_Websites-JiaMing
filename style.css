@@ -130,3 +130,35 @@ main#content {
   color: var(--muted);
   font-style: italic;
 }
+
+/* Assessed process-log entry (ARTD6232 Part C) */
+.process-log {
+  border-left: 4px solid var(--accent);
+  background: #eef3ff;
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 1.25rem;
+  border-radius: 4px;
+}
+
+.process-log h3 {
+  margin: 0 0 0.4rem;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--accent);
+}
+
+.process-log p {
+  margin: 0;
+}
+
+.process-log .process-log-note {
+  margin-top: 0.6rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* Keep the line breaks written in each blog section */
+.acm-section p {
+  white-space: pre-line;
+}
