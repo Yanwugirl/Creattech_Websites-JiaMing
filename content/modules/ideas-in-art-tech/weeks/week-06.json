@@ -1,13 +1,15 @@
 {
+  "method": "The animation uses a fixed overhead view of a digitally constructed paper surface. A circular line appears, is partly erased and is drawn again. The new lines become heavier and the erasing becomes faster. Some faint arcs survive each attempt, so the marks on the page accumulate.\n\nThe soundtrack uses synthetic sounds that suggest a pencil and an eraser moving across paper. The sounds follow the actions on screen. After the quickest erasing sequence, both the image and the sound pause for just over three seconds. Drawing then resumes at a slower pace. The new strokes connect with some of the earlier arcs, and the film cuts while the shape is still open.",
+  "related_work": "Émile Cohl’s Fantasmagorie was one of the lecture examples that made me think about what a simple line can do over time. The lecture used it to discuss how lines can move and transform. In Start Again, I was interested in what happens when earlier lines stay visible. Even after a stroke has been erased, its faint outline can change how the next stroke is seen.\n\nIn Chuck Jones’s Duck Amuck (1953), the animator changes Daffy Duck’s surroundings, appearance and soundtrack. These changes draw attention to how separately controlled elements shape a viewer’s sense of what is happening. I took that as a question for my own animation. Could small changes in the sound of drawing and erasing give a repeated action a different emotional weight? Chuck Jones Gallery, “All about Daffy Duck!”",
+  "references": "Cohl, Émile, director. Fantasmagorie. 1908. Discussed in the Week 6 lecture.\n\nJones, Chuck, director. Duck Amuck. 1953. Discussed in the Week 6 lecture.",
+  "conclusion_future_work": "The project helped me see how a drawing can carry a sense of time. The overlapping arcs show where earlier decisions still affect the image, while the changing pace of the soundtrack suggests how it might feel to make those decisions.\n\nI would next show the film to a few viewers without explaining the idea first. I would ask what they think happens after the silent pause and whether they notice the final line using earlier marks. I could also compare responses to the same sequence with and without sound to see which parts of the pressure come through in the image alone.\n\nWeekly Project：\nMy short animation is called Start Again. It shows someone drawing and erasing a circle over and over. You only see the paper, but the drawing and erasing sounds become more urgent. When I watched it, I felt as if someone was trying to draw a circle they could finally be happy with. Every attempt leaves a mark. After a pause, the new line joins some of the earlier marks. The film ends while the circle is still open, so we don’t know whether the person would keep going.",
+  "date": "2026-11-03T11:04:00.000+00:00",
+  "results_discussion": "When I watched the animation, I felt as if someone was forcing themselves to draw a circle they could finally be satisfied with. The repeated tracing and erasing made me imagine a person hesitating over a decision. Every attempt left something on the page. By the end, I could see both the circle and parts of the process that had produced it.\n\nThe last sequence was designed to suggest that the person had started to work with the earlier marks. When I watched it, I could still feel the pressure to keep correcting the circle. The slower drawing and the reuse of old arcs suggest a change in approach, but the cut leaves open whether the person would stop there. My response is one reading of the film. I would need to hear from other viewers to see whether they notice the same shift.",
   "week": 6,
-  "title": "",
-  "date": "",
-  "introduction": "",
-  "related_work": "",
-  "method": "",
-  "results_discussion": "",
-  "conclusion_future_work": "",
-  "images": [],
-  "video": "",
-  "references": ""
+  "title": "History of Animation",
+  "images": [
+    "assets/images/start_again_storyboard.png"
+  ],
+  "introduction": "In Week 6, Ryan Bishop’s lecture looked at how animation makes still images appear to move and how viewers read that movement as action or emotion. The examples ranged from early experiments with drawn lines and stop-action effects to films that draw attention to their own sound and image construction. One question stood out to me. How much can a viewer infer about a person from the way a line appears, changes and disappears?\n\nI explored this question in Start Again, a 35-second animation in which someone repeatedly draws and erases a circle. The person stays outside the frame. The paper holds the evidence of their attempts, and the soundtrack gives those attempts a rhythm.",
+  "video": ""
 }
